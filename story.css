@@ -1,0 +1,33 @@
+html, body {
+    margin: 0;
+    height: 100%;
+}
+
+body {
+    background: white url("testpic.jpg") center / contain no-repeat;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: black;
+    font-family: Arial, sans-serif;
+    font-size: 2vmin;
+    text-align: center;
+}
+
+.text {
+    width: 50vmin;
+}
+
+.links {
+    margin-top: 3vmin;
+}
+
+.links a {
+    display: block;
+    margin: 1vmin;
+}
+
+a, a:visited {
+    color: blue;
+}
