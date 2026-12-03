@@ -4,28 +4,45 @@ html, body {
 }
 
 body {
-    background: white url("testpic.jpg") center / contain no-repeat;
+    background: white center / contain no-repeat;
     display: flex;
     flex-direction: column;
-    align-items: center;
     justify-content: center;
+    align-items: center;
     color: black;
     font-family: Arial, sans-serif;
-    font-size: 2vmin;
-    text-align: center;
+    font-size: 16px;
 }
 
-.text {
+.text,
+.boxed-text {
     width: 50vmin;
+    border: 2px solid white;
+    background-color: rgba(255, 255, 255, 0.75);
+    padding: 4px 8px;
+    box-sizing: border-box;
 }
 
 .links {
     margin-top: 3vmin;
+    width: 50vmin;
 }
 
 .links a {
     display: block;
     margin: 1vmin;
+    width: 50vmin;
+    border: 2px solid white;
+    background-color: rgba(255, 255, 255, 0.75);
+    padding: 4px 8px;
+    box-sizing: border-box;
+}
+
+body > a {
+    margin-top: 1vmin;
+    border: 2px solid white;
+    background-color: rgba(255, 255, 255, 0.75);
+    padding: 4px 8px;
 }
 
 a, a:visited {
